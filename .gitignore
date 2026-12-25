@@ -1,0 +1,5 @@
+# Les vraies factures ne doivent jamais être publiées.
+*.pdf
+!exemples/facture-fictive.pdf
+mes-factures-*.json
+mes-factures-*.xlsx
